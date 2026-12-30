@@ -1,7 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) I'm Nandakumar Ram or Nanda
 =========================================================================================================================================
 
-Senior SDET and Automation Lead with a hands-on, ownership-driven approach to building scalable full-stack automation frameworks. Combines deep technical expertise with a quality-first mindset, leveraging AI and modern CI/CD practices to accelerate testing and improve delivery outcomes. Passionate about mentoring teams, driving accountability, and delivering customer-focused quality.
+Senior Developer and Automation Lead with a hands-on, ownership-driven approach to building scalable full-stack automation frameworks. Combines deep technical expertise with a quality-first mindset, leveraging AI and modern CI/CD practices to accelerate testing and improve delivery outcomes. Passionate about mentoring teams, driving accountability, and delivering customer-focused quality.
 
 * 🌍  I'm based in Toronto, Canada
 * 🖥️  See my LinkedIn profile at <a href="https://linkedin.com/in/nandakumar-ramkumar71332" target="_blank" rel="noreferrer">
