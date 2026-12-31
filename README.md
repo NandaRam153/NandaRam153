@@ -25,7 +25,7 @@ Senior Developer and Automation Lead with a hands-on, ownership-driven approach 
 🔍 Explore the Codebase → <a href="https://github.com/NandaRam153/AI-Test-Agents-Showcase">AI-Test-Agents-Showcase</a>   
 
 **OpenCart Quality Engineering Framework:** A scalable Playwright & TypeScript automation framework covering UI, API, integration, and end-to-end workflows—with multi-role testing, reusable test architecture, CI/CD integration, and quality-focused automation practices.                                                                                                                                                     
-🔍 Explore the Codebase → <a href="https://github.com/NandaRam153/Opencart-Playwright-Typescript-automation">Opencart-Playwright-Typescript-automation</a> 
+🔍 Explore the Codebase → <a href="https://github.com/NandaRam153/Opencart-Playwright-Typescript-Automation-showcase">Opencart-Playwright-Typescript-Automation-showcase</a> 
 
   
 ### Tech Stack & AI Engineering Tools:
