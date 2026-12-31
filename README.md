@@ -20,7 +20,7 @@ Senior Developer and Automation Lead with a hands-on, ownership-driven approach 
 ***Please be patient — the site may take a minute or two to load. Thank you for your patience while everything gets up and running.***
 
 
-### Showcase Sample projects (contact me for access to actual code):
+### Showcase Sample projects (contact for access to actual code base):
 **AI-Test-agents & DeepEval QE framework:** AI-Test-Agents is a (scaled down version of actual) Staff/Principal SDET reference for agentic QE. It uses Microsoft Agent Framework agents to propose Playwright/API tests and investigate bugs, with DeepEval and pytest scoring agent quality. AI-Investor is the SUT and the deterministic oracle. Agent drafts stay untrusted artifacts, merge-gate CI uses mock LLM mode, and a human remains the merge authority.                                                                                                                                                      
 🔍 Explore the Codebase → <a href="https://github.com/NandaRam153/AI-Test-Agents-Showcase">AI-Test-Agents-Showcase</a>   
 
